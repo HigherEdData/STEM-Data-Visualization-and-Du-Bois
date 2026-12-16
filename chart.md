@@ -33,7 +33,7 @@ images.
 - What are the major STEM chart types that are used by Du Bois?
 - What universal design practices can make charts more accessible and effective?
 - How to interpret STEM charts?
-- What types of charts are suitable for nominal, ordinal, or continuous data?
+- What types of charts are suitable for nominal, ordinal, or continuous variables?
 
 ::::::::::::::::::::::::::::::::::::::::::::::::
 
@@ -49,8 +49,8 @@ images.
 
 ## Data and Chart Types
 
-- We use different charts based on variable types and the relationships between the variables.
-- Du Bois used variants of commonly used graph types: (pie, bar, Cartesian line charts, and choropleth maps).
+- We use **different charts based on variable types** and the relationships between the variables.
+- **Du Bois** used variants of commonly used graph types: (pie, bar, Cartesian line charts, and choropleth maps).
 
 ### Fan Chart and Bar Chart
 <figure>
@@ -71,8 +71,8 @@ images.
 
 
 ### More complex charts
-- You can also explore more complex applications of these chart types using the [Du Bois Resources repository for this lesson:](https://github.com/HigherEdData/Du-Bois-STEM)
-- These more complex chart applications include the fanciful Du Bois spiral, stacked bar charts, and integrated photographs.
+- You can also explore more **complex applications** of these chart types using the [Du Bois Resources repository for this lesson:](https://github.com/HigherEdData/Du-Bois-STEM)
+- These more complex chart applications include the **fanciful Du Bois spiral, stacked bar charts, and integrated photographs.**
 
 <figure>
 <div>
@@ -97,17 +97,16 @@ We use different charts based on variable type. Variables have usually have the 
 
 Charts commonly use visual elements to represent statistics computed from either nominal, ordinal, or numeric/continuous variables, including:
 
-- Proportions (from nominal or ordinal variables) For example, the proportion of people who are women or the proportion of people who either strongly disagree or disagree.
-- Frequencies (from nominal, ordinal, or a quartile of numeric/continuous variables) For example, the number of people who put strongly agree or agree.
-- Central tendencies like means, medians (from numeric/continuous variables) For example, the average height of a sample population.
+- **Proportions** (from nominal or ordinal variables) For example, the proportion of people who are women or the proportion of people who either strongly disagree or disagree.
+- **Frequencies** (from nominal, ordinal, or a quartile of numeric/continuous variables) For example, the number of people who put strongly agree or agree.
+- **Central tendencies** like means, medians (from numeric/continuous variables) For example, the average height of a sample population.
 
 ### Number of variables
 
 Different charts are also used to represent data for multiple related variables.
 
-Univariate is one variable. Typical charts used for nominal univariate graphs are pie charts.
-
-Bivariate are two variables. For example, a scatter plot with two numerical variables.
+- **Univariate** is one variable. Typical charts used for nominal univariate graphs are pie charts.
+- **Bivariate** are two variables. For example, a scatter plot with two numerical variables.
 
 But even pie charts, which represent a distribution across categories of a single categorical variable, can be used to represent data for multiple variables by splitting the chart into separate panels for units in different subcategories.
 
@@ -144,7 +143,7 @@ across bar categories for another variable.
 
 - These graphs allow us to represent relationships between
 two variables with numeric/continuous measures.
-- The **Cartesian line graph* below represents the frequency of the total population within the white and Black categories of a race variable on the Y-axis over year as a numeric/continuous variable on the X-axis.
+- The **Cartesian line graph** below represents the frequency of the total population within the white and Black categories of a race variable on the Y-axis over year as a numeric/continuous variable on the X-axis.
 - **Line graphs** can also use multiple lines for different categories of a variable (like race) to represent the relationship of a 2nd numeric/continuous variable (like average income) on the Y-axis between those categories *and* across variation in a third continuous variable on the X-axis (like year).
 - **Scatter plots** use a similar framework, plotting a point for each observed unit according to its numeric/continuous observed values for one variable on the Y-axis and another variable on the X-axis. Regression or fitted lines
 then represent the relationship between these two variables.
