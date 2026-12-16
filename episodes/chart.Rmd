@@ -33,6 +33,7 @@ images.
 - What are the major STEM chart types that are used by Du Bois?
 - What universal design practices can make charts more accessible and effective?
 - How to interpret STEM charts?
+- What types of charts are suitable for nominal, ordinal, or continuous data?
 
 ::::::::::::::::::::::::::::::::::::::::::::::::
 
@@ -48,8 +49,8 @@ images.
 
 ## Data and Chart Types
 
-- We use different types of graphs based on the types of data and relationships we are analyzing.
-- Du Bois used variants of commonly used graph types: (pie, bar, Cartesian line charts, and statistical maps).
+- We use different charts based on variable types and the relationships between the variables.
+- Du Bois used variants of commonly used graph types: (pie, bar, Cartesian line charts, and choropleth maps).
 
 ### Fan Chart and Bar Chart
 <figure>
@@ -59,7 +60,7 @@ images.
 </div>
 </figure>
 
-### Cartesian Line Chart and Statistical Map
+### Cartesian Line Chart and Choropleth Map
 <figure>
 <div>
 <img src="files/linechart.jpg" width="40%"/>
@@ -69,9 +70,9 @@ images.
 
 
 
-### More complex applications
+### More complex charts
 - You can also explore more complex applications of these chart types using the [Du Bois Resources repository for this lesson:](https://github.com/HigherEdData/Du-Bois-STEM)
-- These more complex applications include the fanciful Du Bois spiral, stacked bar charts, and integrated photographs.
+- These more complex chart applications include the fanciful Du Bois spiral, stacked bar charts, and integrated photographs.
 
 <figure>
 <div>
@@ -82,24 +83,32 @@ images.
 </figure>
 
 
-### Types of Data
+### Data and Variable Types
 
-We use different chart types for different types of data. Two key types of data are sometimes referred to as levels of measurement:
+Data is how we store and represent information. Data is usually in tabular form with rows and columns (think Excel spreadsheet). The rows are the observations, and the columns are the variables. A variable is the way we store information that changes, for example height or population size. 
 
-- **Categorical** (also called nominal. Examples: demographic group or species).
-- **Continuous** (also called interval ratio. Examples: distance, duration, quantity).
+We use different charts based on variable type. Variables have usually have the following key types and are sometimes referred to as levels of measurement:
+
+- **Nominal variable** is a variable that has a categorical "value." Examples: demographic group or species.
+- **Ordinal variable** is a variable that has ordered values, but the ordder does not have calculable values between the ordered values. For example, Likert scale (Strongly agree, agree, disagree, and strongly disagree) or spicy level (mild, medium, hot).
+- **Numeric/Continuous variable** is a variable that has calculable and actual values. Examples: distance, duration, quantity. Sometimes these variables are referred to as continuous.
 
 ### Types of Statistics
 
-Charts commonly use visual elements to represent statistics computed from either categorical or continuous data, including:
+Charts commonly use visual elements to represent statistics computed from either nominal, ordinal, or numeric/continuous variables, including:
 
-- Proportions (from categorical data)
-- Frequencies (from categorical data or a quartile of continuous data)
-- Central tendencies like means, medians (from continuous measures)
+- Proportions (from nominal or ordinal variables) For example, the proportion of people who are women or the proportion of people who either strongly disagree or disagree.
+- Frequencies (from nominal, ordinal, or a quartile of numeric/continuous variables) For example, the number of people who put strongly agree or agree.
+- Central tendencies like means, medians (from numeric/continuous variables) For example, the average height of a sample population.
 
 ### Number of variables
 
-Different variants of charts are also used to represent data for multiple related variables.
+Different charts are also used to represent data for multiple related variables.
+
+Univariate is one variable. Typical charts used for nominal univariate graphs are pie charts.
+
+Bivariate are two variables. For example, a scatter plot with two numerical variables.
+
 But even pie charts, which represent a distribution across categories of a single categorical variable, can be used to represent data for multiple variables by splitting the chart into separate panels for units in different subcategories.
 
 ## Chart Types
@@ -109,10 +118,10 @@ But even pie charts, which represent a distribution across categories of a singl
 - **Pie charts** illustrate the
 proportion (or percentage) of units observed in different exclusive categories (like occupations) within a population, with 
 all the percentages adding up to 100%.
-- This analyzes a distribution across one categorical variable.
+- This univariate approach analyzes a distribution across one nominal variable.
 - **Du Bois' fanchart variant of a pie chart** below creatively compares 
 distributions of people across one categorical variable (occupations)
-within categories for another variable (race).
+within categories for another variable (race). This bivariate approach analyzes a nominal variable across another nominal variable.
 
 ![](files/fanchart.jpg){width=500px}
 
@@ -122,9 +131,9 @@ within categories for another variable (race).
 
 - Bar graphs compare statistics for one variable
 across bar categories for another variable.
-- As in the graph below, a bar graph can represent **statistics for a categorical variable** like frequencies or percentages of literacy **within bar categories** of the other variable (in this case nation). This bar graph thus visualizes elements of a **contingency table.**
-- A bar graph can also represent **statistics of continuous variables** like means **within bar categories** of another variable.
-- **Cluster bar charts** can be used for comparisons across additional categorical variables.
+- As in the graph below, a bar graph can represent **statistics for a nominal or ordinal variable** like frequencies or percentages of literacy **within bar categories** of the other variable (in this case nation). This bar graph thus visualizes elements of a **contingency table.**
+- A bar graph can also represent **statistics of numeric/continuous variables** like means **within bar categories** of another variable.
+- **Cluster bar charts** can be used for comparisons across additional nominal variables.
 
 
 ![](files/barchart.jpg){width=500px}
@@ -134,10 +143,10 @@ across bar categories for another variable.
 ### Cartesian Line Charts
 
 - These graphs allow us to represent relationships between
-two variables with continuous measures.
-- The **Cartesian line graph* below represents the frequency of the total population within the white and Black categories of a race variable on the Y-axis over year as a continuous variable on the X-axis.
-- **Line graphs** can also use multiple lines for different categories of a variable (like race) to represent the relationship of a 2nd continuous variable (like average income) on the Y-axis between those categories *and* across variation in a third continuous variable on the X-axis (like year).
-- **Scatter plots** use a similar framework, plotting a point for each observed unit according to its continuous observed values for one variable on the Y-axis and another variable on the X-axis. Regression or fitted lines
+two variables with numeric/continuous measures.
+- The **Cartesian line graph* below represents the frequency of the total population within the white and Black categories of a race variable on the Y-axis over year as a numeric/continuous variable on the X-axis.
+- **Line graphs** can also use multiple lines for different categories of a variable (like race) to represent the relationship of a 2nd numeric/continuous variable (like average income) on the Y-axis between those categories *and* across variation in a third continuous variable on the X-axis (like year).
+- **Scatter plots** use a similar framework, plotting a point for each observed unit according to its numeric/continuous observed values for one variable on the Y-axis and another variable on the X-axis. Regression or fitted lines
 then represent the relationship between these two variables.
 - **Time series line graphs**, with
 time on the x-axis, are the
@@ -148,9 +157,9 @@ graph.
 
 
 
-### Statistical Maps
+### Choropleth Maps
 
-- **Statistical maps** graph geo-spatial distributions of continuous interval-ratio
+- **Choropleth maps** graph geo-spatial distributions of numeric/continuous interval-ratio
 variables (like the Black
 population of the U.S.) across categorical geographic units
 like states.
@@ -212,9 +221,9 @@ to 1900. What data story do these 2 graphs tell together?
 
 ### Challenge 1: Reading the Chart
 
-* What type of graph is this?
-* What variables are plotted on the chart? Are the variables categorical, ordinal, or interval / ratio?
-* What statistics are plotted?
+* What type of chart is this?
+* What variables are plotted on the chart? Are the variables nominal/categorical, ordinal, or numeric/continuous?
+* What statistics (proportions, frequencies, mean, etc...) are plotted?
 * Which category is highlighted?
 * How does Black illiteracy
 compare to literacy in other
@@ -230,7 +239,7 @@ How does Black illiteracy (the red bar) compare with other countries
 
 ### Answers
  * What variables are plotted: Country, Illiteracy rate
- * Variable types: Country is categorical. Illiteracy rate is continuous, though it is derived from person-level categorical measures (literate or not literate)
+ * Variable types: Country is categorical. Illiteracy rate is numeric/continuous, though it is derived from person-level categorical measures (literate or not literate)
  * Statistics plotted: Proportions (as percentages) of illiteracy rate
  * The Black illiteracy rate is highlighted.
  * Black illiteracy is in the middle of the range for European countries -- higher than for some and lower than for others.
@@ -243,14 +252,14 @@ How does Black illiteracy (the red bar) compare with other countries
 
 ### Challenge 2: Assessing Design Aesthetics and Accessibility
 
-What makes the bar chart above  graph easy or
+What makes the bar chart above  easy or
 difficult to understand?
 
-How is the graph aesthetically
+How is the chart aesthetically
 appealing? How could could it be
 more appealing?
 
-How does this graph take its
+How does this chart take its
 audience into consideration?
 
 What tools would you need to create
@@ -322,8 +331,8 @@ Italy		20
 
 ::::::::::::::::::::::::::::::::::::: keypoints 
 
-- Even simple chart types can convey interesting meaning. Color man be used to emphasize points
-- Use specific charts based on their data type.
+- Even simple chart types can convey interesting meaning. Color can be used to emphasize points
+- Use specific charts based on their variable type.
 - Du Bois’ data charts show best practices for STEM chart accessibility and effectiveness. 
 - Interpret charts by identifying the variables and statistics.
 
